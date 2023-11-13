@@ -1,3 +1,5 @@
+# The RAM initialisation
+
 The RAM initialisation is done by the `ram_initializer` entity that (as of the time of writing on 2023/11/13) is located in the `memory_controller/sd_init.vhd` file in the `memory_controller` branch.
 
 ## Entity IO
@@ -23,6 +25,8 @@ The entity only does something after it has detected that the reset signal is hi
 ## The FSM
 
 The FSM looks like the following.
+
+![RAM initialiser FSM](https://github.com/Team111111111111/DOOMic/blob/memory_controller/pictures/sd_init.png)
 
 ## Address range
 

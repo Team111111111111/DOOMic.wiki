@@ -6,12 +6,16 @@ Combinatorial operators will be implemented as VHDL functions while sequential o
 
 # Combinatorial operations
 
-The bitwise operators:
+## Bitwise operations
+
+Of course we need to implement the four basic bitwise operators:
 
 1. AND
 2. OR
 3. NOT
 4. XOR
+
+The function containing the implementation of the first three can be found in the `src/math/bitwise.vhdl` file. Because the XOR needs to be implemented with a procedure and not a function it is included in the same file that contains the implementation of the comparator.
 
 There is also the shift right and shift left operations. 
 

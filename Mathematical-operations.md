@@ -1,5 +1,7 @@
 This page contains a list of the operators that the ALU group will need to implement.
 
+Each of the implementations can be found in the `src/math` directory.
+
 Combinatorial operators will be implemented as VHDL functions while sequential operations (operations that take more than one clock cycle) will be implemented in VHDL with procedures.
 
 # Combinatorial operations

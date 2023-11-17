@@ -15,7 +15,8 @@ Of course we need to implement the four basic bitwise operators:
 3. NOT
 4. XOR
 
-The function containing the implementation of the first three can be found in the `src/math/bitwise.vhdl` file. Because the XOR needs to be implemented with a procedure and not a function it is included in the same file that contains the implementation of the comparator.
+The function containing the implementation of the first three can be found in the `src/math/bitwise.vhdl` file. 
+The XOR will be embedded in the comparator, which outputs a little more than just bitwise XOR. For that reason the comparator needs to be implemented with a procedure. Therefore it is not put in the same file as the other bitwise operators.
 
 There is also the shift right and shift left operations. 
 

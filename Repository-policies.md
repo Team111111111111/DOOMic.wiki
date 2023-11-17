@@ -20,6 +20,8 @@ All diagrams must be made with Drawio.
 
 Files and directories that are committed may never contain capital letters. The only characters that are allowed are lowercase ascii characters and underscores. 
 
+An exception is made for the project README. Convention states that the name of this file is capitalized.
+
 Branch names may also only contain lowercase ascii characters and underscores. An exception is made for some prefixes.
 
 # Directory structure

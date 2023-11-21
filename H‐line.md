@@ -4,7 +4,7 @@
 #block-diagram
 ![DOC-20231120-WA0010_231121_092334-2](https://github.com/Team111111111111/DOOMic/assets/131680242/43ddea80-2a33-4970-a24d-8f0b6022805e)
 #flowchart
-![Horizontal-psuedo-code-Flowchart drawio (1)](https://github.com/Team111111111111/DOOMic/assets/131680242/071822e7-ee42-4139-971d-97c0289a5aa7)
+![Horizontal-psuedo-code-Flowchart drawio](https://github.com/Team111111111111/DOOMic/assets/131657692/082d02a2-1f90-46cc-9a20-aef5ff8b4a97)
 #text_description
 the very first input gets in and gets buffered.
 Then the next input comes in. the current input and buffered input goes through the cycle.

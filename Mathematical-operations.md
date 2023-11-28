@@ -18,6 +18,10 @@ To calculate `a - b` one can use a multiplier and an adder to obtain the 2's com
 
 Multiplication can be performed using the `multiplier` entity (located in `src/math/multiplier.vhdl`).
 
+As of the time of writing the multiplier is only tested for positive integers. Odds are the component also functions properly for negative integers but this has not yet been verified.
+
+The component has two generics. `n_bits` describes the size of the operands (which is 24 bits by default) and the result in bits while `f_bits` is the amount of bits 'after the comma'. `f_bits` defaults to equal 0.
+
 ## Bitwise operations
 
 Of course we need to implement the four basic bitwise operators:

@@ -6,13 +6,17 @@ Combinatorial operators will be implemented as VHDL functions while sequential o
 
 # Combinatorial operations
 
-## The adder
+## Adding and subtracting
 
 The `adder` entity (located in `src/math/adder.vhdl`) can be used to take the sum or difference of two numbers. 
 
 The component contains a generic `n_bits`. Its default value is 24. It can be changed to make an adder for any word size.
 
 To calculate `a - b` one can use a multiplier and an adder to obtain the 2's complement of `b`. This way you avoid having to use the `complement` entity as a component. This may be preferable if you are using a multiplier and an adder anyway and don't want to use the extra chip area for an unnecessary component.
+
+## Multiplication 
+
+Multiplication can be performed using the `multiplier` entity (located in `src/math/multiplier.vhdl`).
 
 ## Bitwise operations
 

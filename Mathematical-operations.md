@@ -35,7 +35,7 @@ The function containing the implementation of the first three can be found in th
 
 ## Comparator
 
-Located in `src/math/comparator.vhdl`, the comparator can be used to check if one bit-vector produces a larger number than the other. The length of both bit-vectors is specified in the generic `n_bits`, which is equal to `# of bits - 1`. It does not work for negative numbers, but that can be changed if necessary. The input is two bit-vectors of equal length, and the output is a single bit that turns on `<->` bit-vector `a` is larger than bit-vector `b`.
+Located in `src/math/comparator.vhdl`, the comparator can be used to check if one bit-vector produces a larger number than the other. The length of both bit-vectors is specified in the generic `n_bits`, which is equal to # of bits - 1. It does not work for negative numbers, but that can be changed if necessary. The input is two bit-vectors of equal length, and the output is a single bit that turns on <-> bit-vector `a` is larger than bit-vector `b`.
 
 ## Shifters
 

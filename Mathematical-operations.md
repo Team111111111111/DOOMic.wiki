@@ -32,19 +32,16 @@ Of course we need to implement the four basic bitwise operators:
 4. XOR
 
 The function containing the implementation of the first three can be found in the `src/math/bitwise.vhdl` file. 
-The XOR will be embedded in the comparator, which outputs a little more than just bitwise XOR. For that reason the comparator needs to be implemented with a procedure. Therefore it is not put in the same file as the other bitwise operators.
 
 ## Comparator
 
 Located in `src/math/comparator.vhdl`, the comparator can be used to check if one bit-vector produces a larger number than the other. The length of both bit-vectors is specified in the generic `n_bits`, which is equal to `# of bits - 1`. It does not work for negative numbers, but that can be changed if necessary. The input is two bit-vectors of equal length, and the output is a single bit that turns on if and only if bit-vector `a` is larger than bit-vector `b`.
 
+## Shifters
+
 There is also the shift right and shift left operations. 
 
 The logarithmic shifter.
-
-Adder.
-
-Comparator.
 
 # Sequential operations
 

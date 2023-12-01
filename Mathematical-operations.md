@@ -39,8 +39,6 @@ Located in `src/math/comparator.vhdl`, the comparator can be used to check if on
 
 There is also the shift right and shift left operations. 
 
-The logarithmic shifter.
-
 # Sequential operations
 
 We might need more than one clock cycle for the following operations, that is why they are listed as sequential operations.

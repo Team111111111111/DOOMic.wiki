@@ -46,5 +46,4 @@ The logarithmic shifter.
 We might need more than one clock cycle for the following operations, that is why they are listed as sequential operations.
 
 1. Multiplier
-2. Taylor series
-3. Divider
+2. Divider

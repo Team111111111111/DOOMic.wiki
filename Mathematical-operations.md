@@ -33,7 +33,7 @@ The function containing the implementation of the first three can be found in th
 
 ## Fixed value comparators
 
-Located in `src/fixed_comp.vhdl`, the fixed value comparators are three functions bundled together in a package. They can be used to compare the unsigned numeric value of a bitvector to the numbers 16, 32, and 48. Each comparator returns a `1` if the input is larger than their respective threshold, and `0` otherwise. The length of the input bitvector can be adjusted in the generic `n_bits`.
+Located in `src/fixed_comp.vhdl`, the fixed value comparators are three functions bundled together in a package. They can be used to compare the unsigned numeric value of a bitvector to the numbers 16, 32, and 48. Each comparator returns a `1` if the input is larger than their respective threshold, and `0` otherwise. The length of the input bitvector can be adjusted in the generic `n_bits`. Remember to adjust it twice, once in the declaration, and once in the body.
 
 ## Shifters
 

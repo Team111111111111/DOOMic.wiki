@@ -31,9 +31,9 @@ Of course we need to implement the four basic bitwise operators:
 
 The function containing the implementation of the first three can be found in the `src/math/bitwise.vhdl` file. 
 
-## Comparator
+## Fixed value comparators
 
-Located in `src/math/comparator.vhdl`, the comparator can be used to check if one bit-vector produces a larger number than the other. The length of both bit-vectors is specified in the generic `n_bits`. It does not work for negative numbers, but that can be changed if necessary. The input is two bit-vectors of equal length, and the output is a single bit that turns on <-> bit-vector `a` is larger than bit-vector `b`.
+Located in `src/fixed_comp.vhdl`, the fixed value comparators are three functions bundled together in a package. They can be used to compare the unsigned numeric value of a bitvector to the numbers 16, 32, and 48. Each comparator returns a `1` if the input is larger than their respective threshold, and `0` otherwise. The length of the input bitvector can be adjusted in the generic `n_bits`.
 
 ## Shifters
 
